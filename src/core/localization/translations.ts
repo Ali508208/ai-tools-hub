@@ -1,0 +1,293 @@
+// ─────────────────────────────────────────────────────────────────
+// Translations — English & Spanish
+// ─────────────────────────────────────────────────────────────────
+import type { LanguageCode } from "../types";
+
+type TranslationMap = Record<string, string>;
+type Translations = Record<LanguageCode, TranslationMap>;
+
+export const translations: Translations = {
+  en: {
+    // ── App ──────────────────────────────────────────────────────
+    appName: "AI Tools Hub",
+    appTagline: "Your AI-powered productivity suite",
+
+    // ── Dashboard ────────────────────────────────────────────────
+    dashboardGreetingMorning: "Good Morning",
+    dashboardGreetingAfternoon: "Good Afternoon",
+    dashboardGreetingEvening: "Good Evening",
+    dashboardSubtitle: "Here's what's happening today",
+    dashboardAiTools: "AI Tools",
+    dashboardUsageStats: "Today's Stats",
+    dashboardRecentActivity: "Recent Activity",
+    dashboardViewAll: "View All",
+    dashboardTodayStats: "Today's Overview",
+
+    // ── AI Tools ─────────────────────────────────────────────────
+    toolChat: "AI Chat",
+    toolChatDesc: "Chat with your AI assistant",
+    toolImage: "Image Gen",
+    toolImageDesc: "Generate stunning AI images",
+    toolSummarizer: "Summarizer",
+    toolSummarizerDesc: "Condense long texts instantly",
+    toolVoice: "Voice AI",
+    toolVoiceDesc: "Talk to your AI hands-free",
+
+    // ── Chat ─────────────────────────────────────────────────────
+    chatTitle: "AI Chat",
+    chatPlaceholder: "Ask me anything...",
+    chatClear: "Clear",
+    chatTyping: "AI is typing",
+    chatSend: "Send",
+    chatEmptyTitle: "Start a conversation",
+    chatEmptySubtitle: "Ask me anything — I'm here to help!",
+    chatClearConfirm: "Clear Chat",
+    chatClearMessage: "Are you sure you want to clear this conversation?",
+    chatClearYes: "Clear",
+    chatClearNo: "Cancel",
+
+    // ── Image Generator ──────────────────────────────────────────
+    imageTitle: "Image Generator",
+    imagePromptLabel: "Describe your image",
+    imagePromptPlaceholder: "A futuristic city at sunset, photorealistic...",
+    imageGenerate: "Generate Image",
+    imageGenerating: "Generating...",
+    imageSave: "Save Image",
+    imageSaved: "Image saved to gallery!",
+    imageShare: "Share",
+    imageNoResult: "Your generated image will appear here",
+    imageHint: "Be descriptive for better results",
+
+    // ── Summarizer ───────────────────────────────────────────────
+    summarizerTitle: "Text Summarizer",
+    summarizerInputLabel: "Paste your text",
+    summarizerInputPlaceholder:
+      "Paste or type the text you want to summarize...",
+    summarizerButton: "Summarize",
+    summarizerSummarizing: "Summarizing...",
+    summarizerOutputLabel: "Summary",
+    summarizerCopy: "Copy",
+    summarizerCopied: "Copied to clipboard!",
+    summarizerClear: "Clear",
+    summarizerCharacters: "characters",
+    summarizerWords: "words",
+    summarizerSampleText: "Try a sample",
+    summarizerEmpty: "Your summary will appear here",
+
+    // ── Voice Assistant ──────────────────────────────────────────
+    voiceTitle: "Voice Assistant",
+    voiceTapToStart: "Tap to speak",
+    voiceListening: "Listening...",
+    voiceProcessing: "Processing...",
+    voiceResult: "Response",
+    voiceYouSaid: "You said",
+    voiceAiResponse: "AI Response",
+    voiceClear: "Clear",
+    voiceHint: "Hold the mic button and speak clearly",
+
+    // ── Analytics ────────────────────────────────────────────────
+    analyticsTitle: "Analytics",
+    analyticsWeeklyUsage: "Weekly Usage",
+    analyticsToolBreakdown: "Tool Breakdown",
+    analyticsSubscription: "Your Plan",
+    analyticsUpgrade: "Upgrade to Pro",
+    analyticsPlanFree: "Free",
+    analyticsPlanPro: "Pro",
+    analyticsPlanEnterprise: "Enterprise",
+    analyticsPlanFeatures: "Plan Features",
+    analyticsProFeature1: "Unlimited AI Chat messages",
+    analyticsProFeature2: "100 AI image generations/month",
+    analyticsProFeature3: "Priority processing speed",
+    analyticsQueries: "queries",
+    analyticsThisWeek: "This week",
+
+    // ── Profile ──────────────────────────────────────────────────
+    profileTitle: "Profile",
+    profileSettings: "Settings",
+    profileEditProfile: "Edit Profile",
+    profileTheme: "Appearance",
+    profileThemeDark: "Dark Mode",
+    profileThemeLight: "Light Mode",
+    profileLanguage: "Language",
+    profileLanguageEnglish: "English",
+    profileLanguageSpanish: "Spanish",
+    profilePlan: "Subscription",
+    profileUpgrade: "Upgrade Plan",
+    profileAppVersion: "App Version",
+    profileLogout: "Log Out",
+    profileLogoutConfirm: "Log Out",
+    profileLogoutMessage: "Are you sure you want to log out?",
+    profileLogoutYes: "Log Out",
+    profileLogoutNo: "Stay",
+    profileJoined: "Member since",
+    profileNotifications: "Notifications",
+    profilePrivacy: "Privacy & Security",
+    profileHelp: "Help & Support",
+    profileRateApp: "Rate the App",
+
+    // ── Navigation ───────────────────────────────────────────────
+    tabDashboard: "Home",
+    tabAnalytics: "Analytics",
+    tabProfile: "Profile",
+
+    // ── Common ───────────────────────────────────────────────────
+    commonCancel: "Cancel",
+    commonConfirm: "Confirm",
+    commonClose: "Close",
+    commonLoading: "Loading...",
+    commonError: "Something went wrong",
+    commonRetry: "Retry",
+    commonSave: "Save",
+    commonDone: "Done",
+    commonOk: "OK",
+    commonBack: "Back",
+    commonSearch: "Search",
+    commonNoData: "No data available",
+    commonTryAgain: "Try Again",
+    commonComingSoon: "Coming Soon",
+    commonNew: "New",
+    commonPro: "Pro",
+  },
+
+  es: {
+    // ── App ──────────────────────────────────────────────────────
+    appName: "AI Tools Hub",
+    appTagline: "Tu suite de productividad con IA",
+
+    // ── Dashboard ────────────────────────────────────────────────
+    dashboardGreetingMorning: "Buenos Días",
+    dashboardGreetingAfternoon: "Buenas Tardes",
+    dashboardGreetingEvening: "Buenas Noches",
+    dashboardSubtitle: "Esto es lo que está pasando hoy",
+    dashboardAiTools: "Herramientas IA",
+    dashboardUsageStats: "Estadísticas de Hoy",
+    dashboardRecentActivity: "Actividad Reciente",
+    dashboardViewAll: "Ver Todo",
+    dashboardTodayStats: "Resumen de Hoy",
+
+    // ── AI Tools ─────────────────────────────────────────────────
+    toolChat: "Chat IA",
+    toolChatDesc: "Chatea con tu asistente de IA",
+    toolImage: "Generador de Imágenes",
+    toolImageDesc: "Genera imágenes increíbles con IA",
+    toolSummarizer: "Resumidor",
+    toolSummarizerDesc: "Resume textos largos al instante",
+    toolVoice: "Asistente de Voz",
+    toolVoiceDesc: "Habla con tu IA sin manos",
+
+    // ── Chat ─────────────────────────────────────────────────────
+    chatTitle: "Chat IA",
+    chatPlaceholder: "Pregúntame lo que quieras...",
+    chatClear: "Borrar",
+    chatTyping: "La IA está escribiendo",
+    chatSend: "Enviar",
+    chatEmptyTitle: "Inicia una conversación",
+    chatEmptySubtitle: "¡Pregúntame lo que sea, estoy aquí para ayudar!",
+    chatClearConfirm: "Borrar Chat",
+    chatClearMessage: "¿Estás seguro de que deseas borrar esta conversación?",
+    chatClearYes: "Borrar",
+    chatClearNo: "Cancelar",
+
+    // ── Image Generator ──────────────────────────────────────────
+    imageTitle: "Generador de Imágenes",
+    imagePromptLabel: "Describe tu imagen",
+    imagePromptPlaceholder:
+      "Una ciudad futurista al atardecer, fotorrealista...",
+    imageGenerate: "Generar Imagen",
+    imageGenerating: "Generando...",
+    imageSave: "Guardar Imagen",
+    imageSaved: "¡Imagen guardada en la galería!",
+    imageShare: "Compartir",
+    imageNoResult: "Tu imagen generada aparecerá aquí",
+    imageHint: "Sé descriptivo para mejores resultados",
+
+    // ── Summarizer ───────────────────────────────────────────────
+    summarizerTitle: "Resumidor de Texto",
+    summarizerInputLabel: "Pega tu texto",
+    summarizerInputPlaceholder: "Pega o escribe el texto que deseas resumir...",
+    summarizerButton: "Resumir",
+    summarizerSummarizing: "Resumiendo...",
+    summarizerOutputLabel: "Resumen",
+    summarizerCopy: "Copiar",
+    summarizerCopied: "¡Copiado al portapapeles!",
+    summarizerClear: "Limpiar",
+    summarizerCharacters: "caracteres",
+    summarizerWords: "palabras",
+    summarizerSampleText: "Probar ejemplo",
+    summarizerEmpty: "Tu resumen aparecerá aquí",
+
+    // ── Voice Assistant ──────────────────────────────────────────
+    voiceTitle: "Asistente de Voz",
+    voiceTapToStart: "Toca para hablar",
+    voiceListening: "Escuchando...",
+    voiceProcessing: "Procesando...",
+    voiceResult: "Respuesta",
+    voiceYouSaid: "Dijiste",
+    voiceAiResponse: "Respuesta IA",
+    voiceClear: "Limpiar",
+    voiceHint: "Mantén el botón del micrófono y habla claramente",
+
+    // ── Analytics ────────────────────────────────────────────────
+    analyticsTitle: "Analíticas",
+    analyticsWeeklyUsage: "Uso Semanal",
+    analyticsToolBreakdown: "Desglose de Herramientas",
+    analyticsSubscription: "Tu Plan",
+    analyticsUpgrade: "Actualizar a Pro",
+    analyticsPlanFree: "Gratis",
+    analyticsPlanPro: "Pro",
+    analyticsPlanEnterprise: "Empresarial",
+    analyticsPlanFeatures: "Características del Plan",
+    analyticsProFeature1: "Mensajes de chat ilimitados",
+    analyticsProFeature2: "100 imágenes IA por mes",
+    analyticsProFeature3: "Velocidad de procesamiento prioritaria",
+    analyticsQueries: "consultas",
+    analyticsThisWeek: "Esta semana",
+
+    // ── Profile ──────────────────────────────────────────────────
+    profileTitle: "Perfil",
+    profileSettings: "Configuración",
+    profileEditProfile: "Editar Perfil",
+    profileTheme: "Apariencia",
+    profileThemeDark: "Modo Oscuro",
+    profileThemeLight: "Modo Claro",
+    profileLanguage: "Idioma",
+    profileLanguageEnglish: "Inglés",
+    profileLanguageSpanish: "Español",
+    profilePlan: "Suscripción",
+    profileUpgrade: "Actualizar Plan",
+    profileAppVersion: "Versión de la App",
+    profileLogout: "Cerrar Sesión",
+    profileLogoutConfirm: "Cerrar Sesión",
+    profileLogoutMessage: "¿Estás seguro de que deseas cerrar sesión?",
+    profileLogoutYes: "Cerrar Sesión",
+    profileLogoutNo: "Quedarme",
+    profileJoined: "Miembro desde",
+    profileNotifications: "Notificaciones",
+    profilePrivacy: "Privacidad y Seguridad",
+    profileHelp: "Ayuda y Soporte",
+    profileRateApp: "Calificar la App",
+
+    // ── Navigation ───────────────────────────────────────────────
+    tabDashboard: "Inicio",
+    tabAnalytics: "Analíticas",
+    tabProfile: "Perfil",
+
+    // ── Common ───────────────────────────────────────────────────
+    commonCancel: "Cancelar",
+    commonConfirm: "Confirmar",
+    commonClose: "Cerrar",
+    commonLoading: "Cargando...",
+    commonError: "Algo salió mal",
+    commonRetry: "Reintentar",
+    commonSave: "Guardar",
+    commonDone: "Listo",
+    commonOk: "OK",
+    commonBack: "Atrás",
+    commonSearch: "Buscar",
+    commonNoData: "Sin datos disponibles",
+    commonTryAgain: "Intentar de Nuevo",
+    commonComingSoon: "Próximamente",
+    commonNew: "Nuevo",
+    commonPro: "Pro",
+  },
+};

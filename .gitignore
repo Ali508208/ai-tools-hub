@@ -1,0 +1,103 @@
+# Dependencies
+node_modules/
+npm-debug.log
+yarn-error.log
+yarn-debug.log
+
+# React Native
+.metro-cache/
+.gradle
+local.properties
+*.jks
+*.keystore
+
+# iOS
+ios/Pods/
+ios/Podfile.lock
+DerivedData/
+*.xcodeproj/xcuserdata/
+*.xcworkspace/xcuserdata/
+build/
+
+# Android
+android/.gradle/
+android/app/debug/
+android/app/release/
+*.apk
+*.aab
+
+# Xcode
+*.xcodeproj/*
+!*.xcodeproj/project.pbxproj
+*.xcworkspace/*
+!*.xcworkspace/contents.xcworkspacedata
+xcuserdata/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+.env.secret
+
+# IDE and Code Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+*.sublime-workspace
+*.sublime-project
+
+# Build artifacts
+dist/
+build/
+.cache/
+
+# Logs
+logs/
+*.log
+
+# Testing
+coverage/
+.nyc_output/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+
+# Misc
+.babelrc.js.swp
+*.orig
+.ipa
+.app
+.hprof
+*.p8
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Ruby (if using gems)
+.bundle/
+Gemfile.lock
+
+# Watchman
+.watchmanconfig
+
+# Package managers
+package-lock.json
+yarn.lock
+
+# Typescript Cache
+.eslintcache
+
+# Generated files
+!.gitkeep
